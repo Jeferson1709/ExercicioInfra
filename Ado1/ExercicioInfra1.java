@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ExercicioInfra {
+public class ExercicioInfra1 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
